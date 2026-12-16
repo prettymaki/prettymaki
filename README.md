@@ -10,4 +10,4 @@
 ######   [𝗔𝗧𝗔](https://makii.atabook.org) | [𝖳𝖱𝖤𝖤](https://decomytree.net/t/tqqzdmpw)་༘࿐
 <div align="center">
 
- [ₘₑ](https://github.com/odctte) 
+ [ₘₑ](https://github.com/cureful) 
